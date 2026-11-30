@@ -1,0 +1,178 @@
+*
+{
+    font-family: 'Courier New', Courier, monospace;
+}
+
+body
+{
+    background-color: #fefcac;
+    color:black;
+    padding:0px;
+    margin: 0px;
+}
+
+.header
+{
+    background-color: #a65c18;
+    display:flex;
+    height: 80px;
+    width: 100%;
+}
+
+.header img
+{
+    max-width:80px;
+    padding:10px;
+    padding-left:30px;
+}
+
+.navBar
+{
+    display: flex;
+    width:100%;
+    flex-direction: row;
+    gap: 2rem;
+    justify-content: flex-end;
+    padding-right: 40px;
+    align-items: center;
+}
+
+.navBar h3
+{
+    font-size: 15px;
+}
+
+#kort h3
+{
+    color: white;
+    background-color: black;
+    padding:5px;
+    padding-left:10px;
+    padding-right:10px;
+}
+
+.hero-bg
+{
+    background-image: url(/congerdesign-chocolates-491165.jpg);
+    background-size:cover;
+    background-position: center;
+    aspect-ratio:26/9;
+    border-radius: 5px;
+    margin:20px;
+    margin-bottom:60px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+}
+
+.hero-section
+{
+    margin:20px;
+    margin-bottom: 100px;
+}
+
+.hero-section h3
+{
+    text-decoration: underline;
+    text-underline-offset:  10px;
+}
+
+.flex-container
+{
+    display:flex;
+    flex-direction:row;
+    justify-content: space-between;
+    align-items: center;
+    margin-top:30px;
+}
+
+.flex-card
+{
+    display: flex;
+    flex-direction: column;
+    padding:1rem;
+    width: 28%;
+    min-height:400px;
+    background-color: #a65c18;
+    border-radius:5px;
+}
+
+.flex-card img
+{
+    aspect-ratio: 3/2;
+    object-fit: cover;
+    transition: transform 0.2s;
+    border-radius: 3px;
+}
+
+.buy-button :hover
+{
+    transform: scale(1.05);
+}
+
+.buy-button
+{
+    width:100%;
+    text-align: center;
+    background-color: white;
+}
+
+.card-body 
+{
+    color:white;
+    text-align:center;
+}
+
+.card-body p
+{
+    font-size:smaller;
+}
+
+@media (max-width:800px)
+{
+    .flex-container 
+    {
+        flex-direction: column;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .flex-card 
+    {
+        flex:1; 
+        width:80%;
+        padding:1.5rem;
+    }
+
+    .hero-bg
+    {
+        aspect-ratio: 16/9;
+    }
+}
+
+footer
+{
+    background-color: #a65c18;
+    height: 80px;
+    width: 100%;
+    display:flex;
+    padding-left:30px;
+    font-weight: bold;
+}
+
+.footer-1 
+{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap:0.5rem;
+}
+
+.footer-1 img
+{
+    max-height:20px;
+}
